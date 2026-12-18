@@ -1,0 +1,7 @@
+product,price,stock,active
+Coffee,6.5,20,true
+Tea,3.25,15,true
+Soap,2.75,,false
+Mug,4.00,8,true
+Mug,4.00,8,true
+Machine,250.00,1,true
